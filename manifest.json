@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Punchcard",
+  "version": "3.9.1",
+  "description": "Punch your weekly hours into Zoho Sprints in one click.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://sprints.zoho.in/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "Open Punchcard"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sprints.zoho.in/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
