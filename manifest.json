@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Punchcard",
-  "version": "3.9.1",
-  "description": "Punch your weekly hours into Zoho Sprints in one click.",
+  "version": "4.4.1",
+  "description": "Fill your Zoho Sprints weekly timesheet from templates or a plan, and backfill missed weeks safely.",
   "permissions": [
     "storage",
     "tabs",
